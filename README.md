@@ -1,3 +1,5 @@
+> **Important:** `hvisor-tool` has been moved into the [hvisor](https://github.com/syswonder/hvisor) repository as the [`hvisor-tool/`](https://github.com/syswonder/hvisor/tree/dev/hvisor-tool) directory in [hvisor#429](https://github.com/syswonder/hvisor/pull/429). hvisor is now a monorepo; please continue development, issues, and pull requests in the hvisor repository. This standalone repository will be archived.
+
 # README  
 README: [中文](./README-zh.md) | [English](./README.md)  
 
