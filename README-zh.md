@@ -1,3 +1,5 @@
+> **重要：** `hvisor-tool` 已通过 [hvisor#429](https://github.com/syswonder/hvisor/pull/429) 迁移到 [hvisor](https://github.com/syswonder/hvisor) 仓库的 [`hvisor-tool/`](https://github.com/syswonder/hvisor/tree/dev/hvisor-tool) 目录，hvisor 现在是 monorepo。后续开发、issue 和 PR 请在 hvisor 仓库进行；本仓库将归档。
+
 # README
 README：[中文](./README-zh.md) | [English](./README.md)
 
